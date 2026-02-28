@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/main.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/main.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/main.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/main.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/webserver.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/webserver.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/webserver.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/webserver.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/config.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/config.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/config.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/config.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/http/http_conn.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/http/http_conn.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/http/http_conn.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/http/http_conn.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/log/log.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/log/log.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/log/log.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/log/log.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/dbinterface/database_factory.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/dbinterface/database_factory.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/dbinterface/database_factory.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/dbinterface/database_factory.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/dbinterface/postgresql_impl.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/dbinterface/postgresql_impl.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/dbinterface/postgresql_impl.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/dbinterface/postgresql_impl.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer",
+  "command": "/usr/bin/c++   -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/tinywebserver.dir/timer/lst_timer.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/timer/lst_timer.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/timer/lst_timer.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/timer/lst_timer.cpp.o"
+}
+]

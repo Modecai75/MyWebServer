@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/main.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/main.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/main.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/main.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/webserver.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/webserver.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/webserver.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/webserver.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/config.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/config.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/config.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/config.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/http/http_conn.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/http/http_conn.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/http/http_conn.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/http/http_conn.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/log/log.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/log/log.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/log/log.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/log/log.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/CGIpgsql/sql_connection_pool.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/CGIpgsql/sql_connection_pool.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/CGIpgsql/sql_connection_pool.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/CGIpgsql/sql_connection_pool.cpp.o"
+},
+{
+  "directory": "/home/xiaoyu/cpp/TinyWebServer/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -o CMakeFiles/tinywebserver.dir/timer/lst_timer.cpp.o -c /home/xiaoyu/cpp/TinyWebServer/timer/lst_timer.cpp",
+  "file": "/home/xiaoyu/cpp/TinyWebServer/timer/lst_timer.cpp",
+  "output": "CMakeFiles/tinywebserver.dir/timer/lst_timer.cpp.o"
+}
+]

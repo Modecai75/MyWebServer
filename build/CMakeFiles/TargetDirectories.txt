@@ -1,0 +1,3 @@
+/home/xiaoyu/cpp/TinyWebServer/build/CMakeFiles/tinywebserver.dir
+/home/xiaoyu/cpp/TinyWebServer/build/CMakeFiles/edit_cache.dir
+/home/xiaoyu/cpp/TinyWebServer/build/CMakeFiles/rebuild_cache.dir
